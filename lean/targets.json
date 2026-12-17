@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010111-C638-FlooredGeometricCompletenessBelowGoldenRatio",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a87e1886a9cae568a3836843ec1ad4c147daa92dd7fc353e5e40cdbbb1053ed2",
+      "source": {
+        "revision": "d24c1ebfbc6ddf6f9d5abf32a1d2cd1980d62719",
+        "path": "README.md",
+        "sha256": "7466c56c20bac486e124d1e994e4065b8e267db12bbe87a2f9b76bd8f3b6cab7",
+        "authors": [
+          "Ronald L. Graham"
+        ],
+        "locator": "On a conjecture of Erdős in additive number theory (1964), section 4, printed pp. 69–70, sentence continuing across the page break. The definition on printed p. 63 starts with the first positive index and allows one use per index.",
+        "prior_credit": "Ronald L. Graham stated the conjecture in 1964 and repeated it in 1971. Paul Erdős and Ronald L. Graham repeated it in their 1980 monograph. Jesse Geneson refuted it in Theorem 9 of his 2026 preprint, using a Salem-number example and fractional-part results of Artūras Dubickas."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $t>0$ and $1<\\alpha<\\frac{1+\\sqrt{5}}{2}$, is the sequence $(\\lfloor t\\alpha^n\\rfloor)_{n=1}^{\\infty}$ complete? Here completeness means that every sufficiently large integer is a finite sum of terms with pairwise distinct indices. Equal values at different indices may each be used once.",
+          "title": "Graham’s completeness conjecture for floored geometric sequences below the golden ratio",
+          "value": "Formalizing the conjecture pins down which integer sums an explicit counterexample must rule out and preserves the original convention for repeated terms."
+        },
+        "zh": {
+          "statement": "对任意 $t>0$ 和 $1<\\alpha<\\frac{1+\\sqrt{5}}{2}$，数列 $(\\lfloor t\\alpha^n\\rfloor)_{n=1}^{\\infty}$ 是否完备？这里的完备性指每个充分大的整数都能写成有限个下标两两不同的数列项之和。不同下标处的相同数值可以各用一次。",
+          "title": "Graham 关于公比小于黄金比例的取整等比数列完备性的猜想",
+          "value": "形式化这个猜想可以明确反例需要排除哪些整数和，并保留原文处理重复数列项的约定。"
+        }
+      }
+    }
+  }
 }
